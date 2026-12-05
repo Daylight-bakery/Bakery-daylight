@@ -1,0 +1,124 @@
+body {
+    font-family: Arial;
+    background-color: wheat;
+    color: wheat;
+    margin: 0;
+    padding: O;
+}
+
+header {
+    background-color: blanchedalmond;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 3px beige;
+}
+
+header h1 {
+    color: hotpink;
+    font-size: 36px;
+    margin:10px;
+}
+
+header p {
+    color: hotpink;
+    font-size: 16px;
+}
+
+nav {
+    background-color: #d98b9b;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold ;
+    margin: 15px;
+}
+
+
+nav a:hover {
+    color: white;
+}
+
+main {
+    width: 90%;
+    margin: 25px auto;
+}
+
+section {
+    background-color: lightpink;
+    padding: 25px;
+    margin-bottom: 25px ;
+    border: 1px solid palevioletred;
+    border-radius: 12px;
+}
+
+h2 {
+    color: darkred;
+   font-size: 26px;
+    text-align: center;
+}
+
+h3 {
+    color: darkred;
+   font-size: 20px;
+
+}
+
+p {
+    color: darkred;
+   line-height: 1.6;
+
+}
+
+.hero {
+    background-image:  url("chocolate chip bread loaf.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+
+.hero p {
+    color: crimson;
+    font-size: 18px;
+}
+
+.photo-one{
+    width : 250px;
+    border-radius: 12px;
+
+
+}
+
+.product-card{
+    text-align: center;
+
+}
+
+.best-seller{text-align: center;
+color: indianred}
+
+.price {
+    color: palevioletred;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #d98b9b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p{
+    font-size: 14px;
+}
