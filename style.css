@@ -57,25 +57,25 @@ section {
 }
 
 h2 {
-    color: darkred;
+    color: wheat;
    font-size: 26px;
     text-align: center;
 }
 
 h3 {
-    color: darkred;
+    color: wheat;
    font-size: 20px;
 
 }
 
 p {
-    color: darkred;
+    color: wheat;
    line-height: 1.6;
 
 }
 
 .hero {
-    background-image:  url("chocolate chip bread loaf.jpg");
+    background-image:  url("intro.png");
     background-size: cover;
     background-position: center;
     height: 300px;
@@ -121,4 +121,70 @@ footer {
 
 footer p{
     font-size: 14px;
+}
+
+.bake {text-align: center}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th{
+    background-color: #d98b9b;
+    color: hotpink;
+    padding: 12px;
+}
+
+td {color: hotpink;
+    padding: 12px;
+    border: crimson;
+    text-align: center;
+}
+
+.cake {
+    color: hotpink;
+}
+
+form {
+    background-color: pink;
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid crimson;
+    border-radius: 12px;
+}
+
+label {
+    color: crimson;
+    font-weight: bold;
+}
+
+input [type="text"], input [type="email"], select, textarea{
+      width: 90%;
+    margin: 10px;
+    padding: 8px 0 15px;
+    border: 1px hotpink;
+    border-radius: 6px
+}
+
+button {
+    background-color: pink;
+    color: hotpink;
+     padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+
+}
+
+input [type='radio'] {
+    width: auto;
+    margin: 8pc 5px 0
+}
+
+.wisk {
+    color: crimson;
 }
